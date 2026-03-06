@@ -1,0 +1,437 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Infinite Design">
+    <title data-i18n="nav_bookings">Bookings - D D Lanka Tour's & Adventures</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="header-top">
+            <div class="header-top-left">
+                <div class="lang-switcher"></div>
+            </div>
+            <div class="header-logo">
+                <a href="index.html">
+                    <img src="image/logo.png" alt="DD Lanka Tours Logo" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-name">D D Lanka Tour's &amp; Adventures</span>
+                        <span class="logo-tagline">Responsible Way To Travel</span>
+                    </div>
+                </a>
+            </div>
+            <div class="header-top-right">
+                <a href="https://wa.me/94778528925" class="header-phone" target="_blank">
+                    <i class="fab fa-whatsapp"></i> +94 77 852 8925
+                </a>
+                <a href="https://wa.me/94778730515" class="header-phone" target="_blank">
+                    <i class="fab fa-whatsapp"></i> +94 77 873 0515
+                </a>
+                <a href="bookings.html" class="enquire-btn">ENQUIRE NOW</a>
+            </div>
+
+            <!-- Hamburger (mobile only) -->
+            <div class="hamburger" id="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            </div>
+            <nav class="header-nav">
+                <ul class="header-nav-links">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="bookings.html" class="active">BOOKINGS</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                    <li><a href="about.html">OUR STORY</a></li>
+                </ul>
+            </nav>
+    </header>
+
+    <!-- Banner with Scenic Train Ride -->
+    <div class="page-banner"
+        style="background: linear-gradient(rgba(10,61,98,0.55), rgba(15,23,42,0.7)), url('image/pan.jpg') center/cover no-repeat;">
+        <h1 data-i18n="form_title">Book Your Journey</h1>
+        <p class="page-banner-subtitle">Plan your dream Sri Lanka adventure in minutes</p>
+    </div>
+
+    <!-- Booking Form Section -->
+    <section class="main-wrapper">
+        <div class="booking-container reveal-scale">
+
+            <!-- Step Indicator -->
+            <div class="step-indicator">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <span class="step-label">Your Details</span>
+                </div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <span class="step-label">Route & Vehicle</span>
+                </div>
+                <div class="step active">
+                    <div class="step-number">3</div>
+                    <span class="step-label">Send</span>
+                </div>
+            </div>
+
+            <form id="tour-booking-form" class="booking-form">
+
+                <div class="form-group">
+                    <label for="b_name" data-i18n="name"><i class="fas fa-user"
+                            style="margin-right:8px;color:var(--accent);"></i>Full Name</label>
+                    <input type="text" id="b_name" required data-i18n="name" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group row-group">
+                    <div class="half-width">
+                        <label for="b_phone" data-i18n="phone"><i class="fas fa-phone"
+                                style="margin-right:8px;color:var(--accent);"></i>Phone Number</label>
+                        <input type="tel" id="b_phone" required data-i18n="phone" placeholder="+94 XX XXX XXXX">
+                    </div>
+                    <div class="half-width">
+                        <label for="b_email" data-i18n="email"><i class="fas fa-envelope"
+                                style="margin-right:8px;color:var(--accent);"></i>Email Address</label>
+                        <input type="email" id="b_email" data-i18n="email" placeholder="your@email.com">
+                    </div>
+                </div>
+
+                <div class="form-group row-group">
+                    <div class="half-width">
+                        <label for="b_date" data-i18n="travel_date"><i class="fas fa-calendar-alt"
+                                style="margin-right:8px;color:var(--accent);"></i>Travel Date</label>
+                        <input type="date" id="b_date" required>
+                    </div>
+                    <div class="half-width">
+                        <label for="b_time" data-i18n="travel_time"><i class="fas fa-clock"
+                                style="margin-right:8px;color:var(--accent);"></i>Travel Time</label>
+                        <input type="time" id="b_time">
+                    </div>
+                </div>
+
+                <div class="form-group row-group">
+                    <div class="half-width" style="width: 100%;">
+                        <label for="b_travelers" data-i18n="num_travelers"><i class="fas fa-users"
+                                style="margin-right:8px;color:var(--accent);"></i>Number of Travelers</label>
+                        <input type="number" id="b_travelers" min="1" required data-i18n="num_travelers"
+                            placeholder="1">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label data-i18n="vehicle_type"
+                        style="display:flex;justify-content:space-between;align-items:center;">
+                        <span><i class="fas fa-car" style="margin-right:8px;color:var(--accent);"></i>Vehicle
+                            Type</span>
+                    </label>
+                    <div class="vehicle-selector">
+
+                        <!-- TUK -->
+                        <label class="vehicle-option">
+                            <input type="radio" name="b_vehicle" value="Tuk" required>
+                            <div class="vehicle-card">
+                                <img src="image/veh/tuk.png" alt="Tuk Tuk"
+                                    style="max-height:65px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-bottom:5px;">
+                                <span>Tuk</span>
+                                <small><i class="fas fa-user" style="font-size:0.6rem"></i> 2 passengers</small>
+                                <span class="vcard-see-more" onclick="toggleVInfo(this,event)">&#9660; details</span>
+                                <div class="vcard-info" style="display:none;">
+                                    <p>Budget-friendly 3-wheeler. Great for narrow streets &amp; heavy traffic.</p>
+                                    <p><em>Ex: Bajaj, TVS Three Wheelers</em></p>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- BIKE -->
+                        <label class="vehicle-option">
+                            <input type="radio" name="b_vehicle" value="Bike">
+                            <div class="vehicle-card">
+                                <img src="image/veh/bike.jpg" alt="Bike"
+                                    style="max-height:65px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-bottom:5px;">
+                                <span>Bike</span>
+                                <small><i class="fas fa-user" style="font-size:0.6rem"></i> 1 passenger</small>
+                                <span class="vcard-see-more" onclick="toggleVInfo(this,event)">&#9660; details</span>
+                                <div class="vcard-info" style="display:none;">
+                                    <p>Fast &amp; nimble. Ideal for solo travel &amp; scenic routes.</p>
+                                    <p><em>Ex: Honda, Yamaha, TVS motorcycles</em></p>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- FLEX -->
+                        <label class="vehicle-option">
+                            <input type="radio" name="b_vehicle" value="Flex">
+                            <div class="vehicle-card">
+                                <img src="image/veh/flex.png" alt="Flex"
+                                    style="max-height:65px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-bottom:5px;">
+                                <span>Flex</span>
+                                <small><i class="fas fa-user" style="font-size:0.6rem"></i> 3 passengers</small>
+                                <span class="vcard-see-more" onclick="toggleVInfo(this,event)">&#9660; details</span>
+                                <div class="vcard-info" style="display:none;">
+                                    <p>Economical &amp; efficient micro car. Budget-friendly choice.</p>
+                                    <p><em>Ex: Suzuki Alto, Tata Nano, Maruti Alto, Micro Panda</em></p>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- MINI -->
+                        <label class="vehicle-option">
+                            <input type="radio" name="b_vehicle" value="Mini">
+                            <div class="vehicle-card">
+                                <img src="image/veh/mini.jpg" alt="Mini"
+                                    style="max-height:65px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-bottom:5px;">
+                                <span>Mini</span>
+                                <small><i class="fas fa-user" style="font-size:0.6rem"></i> 3 passengers</small>
+                                <span class="vcard-see-more" onclick="toggleVInfo(this,event)">&#9660; details</span>
+                                <div class="vcard-info" style="display:none;">
+                                    <p>Quick &amp; convenient. Comfortable &amp; fuel-efficient small car.</p>
+                                    <p><em>Ex: Wagon R, Celerio, Toyota Vitz, Toyota Aqua</em></p>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- CAR -->
+                        <label class="vehicle-option">
+                            <input type="radio" name="b_vehicle" value="Car">
+                            <div class="vehicle-card">
+                                <img src="image/veh/car.jpg" alt="Car"
+                                    style="max-height:65px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-bottom:5px;">
+                                <span>Car</span>
+                                <small><i class="fas fa-user" style="font-size:0.6rem"></i> 4 passengers</small>
+                                <span class="vcard-see-more" onclick="toggleVInfo(this,event)">&#9660; details</span>
+                                <div class="vcard-info" style="display:none;">
+                                    <p>Stylish &amp; comfortable. Perfect for longer trips.</p>
+                                    <p><em>Ex: Toyota Prius, Axio, Honda Fit Shuttle, Allion, Premio, Vezel</em></p>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- MINIVAN -->
+                        <label class="vehicle-option">
+                            <input type="radio" name="b_vehicle" value="Minivan">
+                            <div class="vehicle-card">
+                                <img src="image/veh/minivan.png" alt="Minivan"
+                                    style="max-height:65px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-bottom:5px;">
+                                <span>Mini van</span>
+                                <small><i class="fas fa-user" style="font-size:0.6rem"></i> 5 passengers</small>
+                                <span class="vcard-see-more" onclick="toggleVInfo(this,event)">&#9660; details</span>
+                                <div class="vcard-info" style="display:none;">
+                                    <p>Spacious &amp; versatile. Dual A/C. Great for families or groups.</p>
+                                    <p><em>Ex: Toyota Every, Suzuki Every, Caravan, Dolphin, HIJET</em></p>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- VAN -->
+                        <label class="vehicle-option">
+                            <input type="radio" name="b_vehicle" value="Van">
+                            <div class="vehicle-card">
+                                <img src="image/veh/van.jpg" alt="Van"
+                                    style="max-height:65px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-bottom:5px;">
+                                <span>Van</span>
+                                <small><i class="fas fa-user" style="font-size:0.6rem"></i> 10 passengers</small>
+                                <span class="vcard-see-more" onclick="toggleVInfo(this,event)">&#9660; details</span>
+                                <div class="vcard-info" style="display:none;">
+                                    <p>Large &amp; comfortable. Maximum space for extended travel.</p>
+                                    <p><em>Ex: Toyota KDH, Toyota Commuter, Toyota HiAce</em></p>
+                                </div>
+                            </div>
+                        </label>
+
+                        <!-- ROSA BUS -->
+                        <label class="vehicle-option">
+                            <input type="radio" name="b_vehicle" value="Rosa Bus">
+                            <div class="vehicle-card">
+                                <img src="image/veh/bus.jpg" alt="Rosa Bus"
+                                    style="max-height:65px;width:auto;object-fit:contain;mix-blend-mode:multiply;margin-bottom:5px;">
+                                <span>Rosa Bus</span>
+                                <small><i class="fas fa-user" style="font-size:0.6rem"></i> 25 passengers</small>
+                                <span class="vcard-see-more" onclick="toggleVInfo(this,event)">&#9660; details</span>
+                                <div class="vcard-info" style="display:none;">
+                                    <p>Large coach for big groups. Ideal for tours &amp; events.</p>
+                                    <p><em>Ex: Toyota Rosa, Coaster, TATA mini-coach</em></p>
+                                </div>
+                            </div>
+                        </label>
+
+                    </div>
+                </div>
+
+
+
+                <div class="form-group row-group">
+                    <div class="half-width">
+                        <label for="b_pickup" data-i18n="pickup_loc"><i class="fas fa-map-marker-alt"
+                                style="margin-right:8px;color:var(--emerald);"></i>Pickup Location</label>
+                        <select id="b_pickup" required>
+                            <option value="">-- Select --</option>
+                            <option value="Bandaranaike International Airport (CMB)">Bandaranaike International Airport
+                                (CMB)</option>
+                            <option value="Mattala Rajapaksa International Airport (HRI)">Mattala Rajapaksa
+                                International Airport (HRI)</option>
+                            <option value="Anuradhapura">Anuradhapura</option>
+                            <option value="Arugam Bay">Arugam Bay</option>
+                            <option value="Badulla">Badulla</option>
+                            <option value="Batticaloa">Batticaloa</option>
+                            <option value="Bentota">Bentota</option>
+                            <option value="Colombo">Colombo</option>
+                            <option value="Dambulla">Dambulla</option>
+                            <option value="Ella">Ella</option>
+                            <option value="Galle">Galle</option>
+                            <option value="Hambantota">Hambantota</option>
+                            <option value="Hikkaduwa">Hikkaduwa</option>
+                            <option value="Jaffna">Jaffna</option>
+                            <option value="Kandy">Kandy</option>
+                            <option value="Katunayake">Katunayake</option>
+                            <option value="Kurunegala">Kurunegala</option>
+                            <option value="Matara">Matara</option>
+                            <option value="Mirissa">Mirissa</option>
+                            <option value="Mount Lavinia">Mount Lavinia</option>
+                            <option value="Negombo">Negombo</option>
+                            <option value="Nuwara Eliya">Nuwara Eliya</option>
+                            <option value="Polonnaruwa">Polonnaruwa</option>
+                            <option value="Ratnapura">Ratnapura</option>
+                            <option value="Sigiriya">Sigiriya</option>
+                            <option value="Tangalle">Tangalle</option>
+                            <option value="Trincomalee">Trincomalee</option>
+                            <option value="Unawatuna">Unawatuna</option>
+                            <option value="Weligama">Weligama</option>
+                            <option value="Yala">Yala</option>
+                        </select>
+                    </div>
+                    <div class="half-width">
+                        <label for="b_drop" data-i18n="drop_loc"><i class="fas fa-flag-checkered"
+                                style="margin-right:8px;color:var(--coral);"></i>Drop Location</label>
+                        <select id="b_drop" required>
+                            <option value="">-- Select --</option>
+                            <option value="Bandaranaike International Airport (CMB)">Bandaranaike International Airport
+                                (CMB)</option>
+                            <option value="Mattala Rajapaksa International Airport (HRI)">Mattala Rajapaksa
+                                International Airport (HRI)</option>
+                            <option value="Anuradhapura">Anuradhapura</option>
+                            <option value="Arugam Bay">Arugam Bay</option>
+                            <option value="Badulla">Badulla</option>
+                            <option value="Batticaloa">Batticaloa</option>
+                            <option value="Bentota">Bentota</option>
+                            <option value="Colombo">Colombo</option>
+                            <option value="Dambulla">Dambulla</option>
+                            <option value="Ella">Ella</option>
+                            <option value="Galle">Galle</option>
+                            <option value="Hambantota">Hambantota</option>
+                            <option value="Hikkaduwa">Hikkaduwa</option>
+                            <option value="Jaffna">Jaffna</option>
+                            <option value="Kandy">Kandy</option>
+                            <option value="Katunayake">Katunayake</option>
+                            <option value="Kurunegala">Kurunegala</option>
+                            <option value="Matara">Matara</option>
+                            <option value="Mirissa">Mirissa</option>
+                            <option value="Mount Lavinia">Mount Lavinia</option>
+                            <option value="Negombo">Negombo</option>
+                            <option value="Nuwara Eliya">Nuwara Eliya</option>
+                            <option value="Polonnaruwa">Polonnaruwa</option>
+                            <option value="Ratnapura">Ratnapura</option>
+                            <option value="Sigiriya">Sigiriya</option>
+                            <option value="Tangalle">Tangalle</option>
+                            <option value="Trincomalee">Trincomalee</option>
+                            <option value="Unawatuna">Unawatuna</option>
+                            <option value="Weligama">Weligama</option>
+                            <option value="Yala">Yala</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-whatsapp submit-btn" style="width: 100%; margin-top:20px;">
+                    <i class="fab fa-whatsapp"></i> <span data-i18n="btn_send_message">Send via WhatsApp</span>
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+
+
+    <!-- Scenic Sri Lanka Full Banner -->
+    <div class="full-bleed-banner reveal" style="margin-top: 2rem; margin-bottom: 2rem;">
+        <img src="image/22.png" alt="Destinations in Sri Lanka">
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>D D Lanka Tour's & Adventures</h3>
+                <p data-i18n="about_text">D D Lanka Tour's & Adventures is a Sri Lanka—“based travel and transport
+                    service
+                    providing unforgettable journeys across the island.</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/16qXvUWScp/?mibextid=qi2Omg" target="_blank"
+                        aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/94778528925" target="_blank" aria-label="WhatsApp +94 77 852 8925"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://wa.me/94778730515" target="_blank" aria-label="WhatsApp +94 77 873 0515"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3 data-i18n="nav_contact">Contact</h3>
+
+                <p><a href="https://wa.me/94778528925" target="_blank" style="color: inherit;"><i
+                            class="fab fa-whatsapp" style="color: #25D366; margin-right: 8px;"></i>WhatsApp: +94 77 852
+                        8925</a></p>
+                <p><a href="https://wa.me/94778730515" target="_blank" style="color: inherit;"><i
+                            class="fab fa-whatsapp" style="color: #128C7E; margin-right: 8px;"></i>WhatsApp (Business):
+                        +94 77 873 0515</a></p>
+                <p><i class="fas fa-envelope"></i> ekanayakedmitha171@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Sri Lanka</p>
+            </div>
+        </div>
+        <div id="footer-credit-container" class="footer-credit-container"></div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/credit.js"></script>
+
+    <script>
+        /* Vehicle card "details" toggle */
+        function toggleVInfo(btn, e) {
+            e.preventDefault();
+            e.stopPropagation();
+            var info = btn.nextElementSibling;
+            var isOpen = info.style.display === 'block';
+            info.style.display = isOpen ? 'none' : 'block';
+            btn.textContent = isOpen ? '\u25BC details' : '\u25B2 hide';
+        }
+    </script>
+
+    <!-- Google Translate (hidden – driven by custom picker) -->
+    <div id="google_translate_element"></div>
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,si,hi,fr,it,de,ar',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+</body>
+
+</html>
